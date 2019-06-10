@@ -1,0 +1,7 @@
+El proyecto se basa en la utilización de una FPGA para recibir y procesar información proveniente desde distintos tipos de sensores. 
+
+De esta forma, mediante la flexibilidad que ofrece la FPGA, se propone una arquitectura orientada a integrar las funcionalidades de dispositivos heterogéneos mientras que al mismo tiempo, se busca cumplir con las especificaciones de diseño.
+
+Secciones
+
+* 
