@@ -1,0 +1,3 @@
+La comunicación es realizada mediante un enlace ethernet de 100 mb/s. Sobre el procesador Microblaze se monta un servidor TCP/IP con ip local 192.168.1.10 que escucha en el puerto 7. Luego, para manejar solicitudes entrantes, se utilizan interrupciones sobre el flujo principal del programa que llaman a funciones tipo "callback", ya sea para recibir o enviar información a travez del socket. En este caso, se genera una solicitud cada vez que el o los clientes conectados envian un paquete TCP.
+
+![ethernet](https://user-images.githubusercontent.com/6885419/59155764-91409b00-8a5e-11e9-85bc-cd3392414d2e.png)
