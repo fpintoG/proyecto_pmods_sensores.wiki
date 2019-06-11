@@ -8,5 +8,5 @@
 * [Buffer de 100 muestras sin limitar tiempo de muestreo](https://github.com/fpintoG/proyecto_pmods_sensores/wiki/Buffer-de-100-muestras-sin-limitar-tiempo-de-muestreo)
 * [Buffer de 1000 muestras sin limitar tiempo de muestreo](https://github.com/fpintoG/proyecto_pmods_sensores/wiki/Buffer-de-1000-muestras-sin-limitar-tiempo-de-muestreo)
 * [Prueba de enlace de comunicación](https://github.com/fpintoG/proyecto_pmods_sensores/wiki/Prueba-de-enlace-de-comunicación)
-### [Conclusiones y posibles mejoras]()
+### [Conclusiones y posibles mejoras](https://github.com/fpintoG/proyecto_pmods_sensores/wiki/Conclusiones-y-posibles-mejoras)
 
