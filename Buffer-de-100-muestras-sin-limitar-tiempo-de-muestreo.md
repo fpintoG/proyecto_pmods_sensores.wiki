@@ -1,0 +1,5 @@
+En esta prueba se puede observar la gráfica en tiempo real de las mediciones provenientes desde ambos sensores, así como el resultado procesado por el algoritmo de "sensor fusion".
+
+![sensors_distance](https://user-images.githubusercontent.com/6885419/59168936-fdc2a500-8b05-11e9-9ba8-587b4f93f8a8.jpg)
+
+La imagen muestra que cuando la entropía recibida del sensor de ultrasonido es alta (lo cual implica que se está recibiendo poca información desde este sensor debido a la alta variabilidad) en el rango que abarca desde 0 y 20, se nota que el algoritmo tiende a considerar más las mediciones del sensor infrarrojo, y por ende, no se experimentan las variaciones generadas en el sensor de ultrasonido. Luego entre los instantes 30 y 50, se observa que dado que ambos sensores se mantienen estables, las medidas del algoritmo equivalen a un promedio entre la información de los distintos dispositivos. Por ultimo, se considera el rango entre los instantes 75 y 90, donde se ve que cuando el sensor infrarrojo se vuelve inestable, se le da una mayor ponderación a la información proveniente del sensor de ultrasonido.
