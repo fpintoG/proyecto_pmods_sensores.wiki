@@ -4,4 +4,4 @@ De esta forma, mediante la flexibilidad que ofrece la FPGA, se propone una arqui
 
 Secciones
 
-* 
+* (Arquitectura del sistema)
