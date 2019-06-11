@@ -3,7 +3,7 @@
 * [Interfaz con sensores](https://github.com/fpintoG/proyecto_pmods_sensores/wiki/Diseño-de-interfaz-con-sensores)
 * [Módulo de procesamiento](https://github.com/fpintoG/proyecto_pmods_sensores/wiki/Módulo-de-procesamiento)
 * [Implementación de servidor TCP](https://github.com/fpintoG/proyecto_pmods_sensores/wiki/Implementación-de-servidor-TCP)
-* [interfaz cliente](https://github.com/fpintoG/proyecto_pmods_sensores/wiki/Interfaz-para-cliente)
+* [Interfaz cliente](https://github.com/fpintoG/proyecto_pmods_sensores/wiki/Interfaz-para-cliente)
 ### [Pruebas realizadas](https://github.com/fpintoG/proyecto_pmods_sensores/wiki/Pruebas-realizadas)
 * [Buffer de 100 muestras sin limitar tiempo de muestreo](https://github.com/fpintoG/proyecto_pmods_sensores/wiki/Buffer-de-100-muestras-sin-limitar-tiempo-de-muestreo)
 * [Buffer de 1000 muestras sin limitar tiempo de muestreo](https://github.com/fpintoG/proyecto_pmods_sensores/wiki/Buffer-de-1000-muestras-sin-limitar-tiempo-de-muestreo)
