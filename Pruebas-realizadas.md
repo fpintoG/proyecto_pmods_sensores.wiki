@@ -8,4 +8,4 @@ En la siguiente imagen se muestra el ambiente de pruebas utilizado. En este se l
 
 * [Buffer de 100 muestras sin limitar tiempo de muestreo](https://github.com/fpintoG/proyecto_pmods_sensores/wiki/Buffer-de-100-muestras-sin-limitar-tiempo-de-muestreo)
 * [Buffer de 100 muestras sin limitar tiempo de muestreo](https://github.com/fpintoG/proyecto_pmods_sensores/wiki/Buffer-de-1000-muestras-sin-limitar-tiempo-de-muestreo) 
-* [Buffer de 1000 muestras sin limitar tiempo de muestreo](https://github.com/fpintoG/proyecto_pmods_sensores/wiki/Prueba-de-enlace-de-comunicación)
+* [Prueba de enlace de comunicación](https://github.com/fpintoG/proyecto_pmods_sensores/wiki/Prueba-de-enlace-de-comunicación)
