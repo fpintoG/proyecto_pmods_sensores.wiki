@@ -2,7 +2,8 @@ El proyecto se basa en la utilización de una FPGA para recibir y procesar infor
 
 De esta forma, mediante la flexibilidad que ofrece la FPGA, se propone una arquitectura orientada a integrar las funcionalidades de dispositivos heterogéneos mientras que al mismo tiempo, se busca cumplir con las especificaciones de diseño.
 
-Secciones
+### Secciones
 
 * [Arquitectura del sistema](https://github.com/fpintoG/proyecto_pmods_sensores/wiki/Arquitectura-del-sistema)
 * [Pruebas realizadas](https://github.com/fpintoG/proyecto_pmods_sensores/wiki/Pruebas-realizadas)
+* Conclusiones y posibles mejoras
