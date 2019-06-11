@@ -4,4 +4,4 @@ De esta forma, mediante la flexibilidad que ofrece la FPGA, se propone una arqui
 
 Secciones
 
-* [https://github.com/fpintoG/proyecto_pmods_sensores/wiki/Arquitectura-del-sistema](Arquitectura del sistema)
+* [Arquitectura del sistema](https://github.com/fpintoG/proyecto_pmods_sensores/wiki/Arquitectura-del-sistema)
