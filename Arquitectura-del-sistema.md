@@ -4,4 +4,7 @@ El diseño a alto nivel del sistema consiste en la implementación de un servido
 
 Secciones
 
-* 
+* [Interfaz con sensores](https://github.com/fpintoG/proyecto_pmods_sensores/wiki/Diseño-de-interfaz-con-sensores)
+* [Módulo de procesamiento](https://github.com/fpintoG/proyecto_pmods_sensores/wiki/Módulo-de-procesamiento)
+* [Implementación de servidor TCP](https://github.com/fpintoG/proyecto_pmods_sensores/wiki/Implementación-de-servidor-TCP)
+* [Interfaz cliente](https://github.com/fpintoG/proyecto_pmods_sensores/wiki/Interfaz-para-cliente)
