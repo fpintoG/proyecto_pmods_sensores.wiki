@@ -2,7 +2,7 @@ El diseño a alto nivel del sistema consiste en la implementación de un servido
 
 ![diagrama_general_proyecto](https://user-images.githubusercontent.com/6885419/59152844-659bc180-8a1a-11e9-9238-d148de9c8314.png)
 
-Secciones
+### Secciones de la arquitectura
 
 * [Interfaz con sensores](https://github.com/fpintoG/proyecto_pmods_sensores/wiki/Diseño-de-interfaz-con-sensores)
 * [Módulo de procesamiento](https://github.com/fpintoG/proyecto_pmods_sensores/wiki/Módulo-de-procesamiento)
