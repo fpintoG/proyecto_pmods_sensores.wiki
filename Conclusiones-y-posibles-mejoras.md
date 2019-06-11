@@ -1,1 +1,5 @@
-conclusion
+De las pruebas realizadas, se observa que el sistema cumple con los requerimientos básicos de diseño, ya que este es capaz de obtener la información desde los sensores, procesarla y posteriormente enviarla a través de la red cuando es solicitada. 
+
+Sin embargo, también se nota que dada la implementación del socket TCP, se experimenta cierto retardo en el envío de los datos, lo cual se debe a que por cada petición se debe establecer una nueva conexión donde el servidor y cliente intercambian datos propios del protocolo. Esto se puede mejorar si se cambia a un modelo que envíe los datos vía UDP, o bien, mediante un protocolo implementado diractamente en el hardware de la FPGA.
+
+Por otra parte, cuando se reciben datos desde el sensor de ultrasonido, se debe implentar una etapa donde es necesario generar un pulso de salida, para luego medir el ancho del pulso recibido, lo cual es realizado por el programa corriendo sobre el procesador Microblaze. Esto se podría mejorar mediante el diseño modulo especializado de hardware que se comunique con el procesador de la FPGA.
