@@ -6,7 +6,7 @@ Se busca leer dos sensores orientados a medir distancia.
 
 El primero es un sensor infrarrojo, cuya entrada es análoga, por lo que es necesario utilizar un ADC de 12 bits para recibir la señal digital en la FPGA. La señal obtenida es transformada a distancia utilizando la curva de distancia/voltaje proporcionada por el fabricante.
 
-** En el proyecto actual se debe arreglar  la calibración del sensor al momento de transformar desde voltaje a distancia (ver curva de voltaje) . **
+**En el proyecto actual se debe arreglar  la calibración del sensor al momento de transformar desde voltaje a distancia (ver curva de voltaje).**
 
 #### Sensor HC-SR04
 
